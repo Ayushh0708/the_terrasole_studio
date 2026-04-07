@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TERRASOLE 🍁 — Handcrafted with Love</title>
+  <link rel="stylesheet" href="css/reset.css"/>
+  <link rel="stylesheet" href="css/variables.css"/>
+  <link rel="stylesheet" href="css/layout.css"/>
+  <link rel="stylesheet" href="css/components.css"/>
+  <link rel="stylesheet" href="css/animations.css"/>
+  <link rel="stylesheet" href="css/responsive.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="leaf">🍁</span>
+      <span class="brand-name">TERRASOLE</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Shop</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="cart-btn" id="cartBtn" onclick="Cart.toggle()">
+        🛒 <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" onclick="UI.toggleMenu()">☰</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-tag reveal">Two minds, one dream ✨</p>
+      <h1 class="hero-title reveal">Handcrafted<br/><em>with love</em></h1>
+      <p class="hero-sub reveal">Homemade products & thoughtful gifts,<br/>made just for you 🍁</p>
+      <a href="#products" class="btn-primary reveal">Shop Now</a>
+    </div>
+    <div class="hero-floats">
+      <span class="float f1">🍁</span>
+      <span class="float f2">🎁</span>
+      <span class="float f3">✨</span>
+      <span class="float f4">🍁</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="strip">
+    <div class="strip-inner">
+      <span>🍁 TERRASOLE</span><span>✨ HANDMADE GIFTS</span><span>🎉 ORDERS OPEN</span><span>🥂 QUALITY PRODUCTS</span>
+      <span>🍁 TERRASOLE</span><span>✨ HANDMADE GIFTS</span><span>🎉 ORDERS OPEN</span><span>🥂 QUALITY PRODUCTS</span>
+    </div>
+  </div>
+
+  <!-- PRODUCTS -->
+  <section class="products-section" id="products">
+    <div class="section-header">
+      <p class="section-tag">Our Collection</p>
+      <h2 class="section-title">Shop with Love</h2>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs" id="filterTabs">
+      <button class="tab active" data-filter="all">All</button>
+      <button class="tab" data-filter="homemade">Homemade</button>
+      <button class="tab" data-filter="gifts">Gifts</button>
+      <button class="tab" data-filter="seasonal">Seasonal</button>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="product-grid" id="productGrid">
+      <!-- Populated by products.js -->
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <div class="about-text">
+        <p class="section-tag">Our Story</p>
+        <h2>We Are Finally Here 🍾</h2>
+        <p>Two minds. One dream. TERRASOLE was born from passion and a love for handcrafted things. Every product is made with care, every gift wrapped with warmth.</p>
+        <p>We create homemade products and special gift items that carry a personal touch you won't find anywhere else.</p>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+      </div>
+      <div class="about-stats">
+        <div class="stat"><span class="stat-num">29+</span><span>Products</span></div>
+        <div class="stat"><span class="stat-num">112</span><span>Happy Customers</span></div>
+        <div class="stat"><span class="stat-num">100%</span><span>Handmade</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / ORDER -->
+  <section class="contact-section" id="contact">
+    <div class="section-header">
+      <p class="section-tag">Place an Order</p>
+      <h2 class="section-title">Let's Connect 🎉</h2>
+    </div>
+    <div class="contact-inner">
+      <form class="order-form" id="orderForm" onsubmit="Order.submit(event)">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="custName" placeholder="Full Name" required/>
+        </div>
+        <div class="form-group">
+          <label>Phone / WhatsApp</label>
+          <input type="tel" id="custPhone" placeholder="+91 XXXXXXXXXX" required/>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="custEmail" placeholder="you@email.com"/>
+        </div>
+        <div class="form-group">
+          <label>Delivery Address</label>
+          <textarea id="custAddress" placeholder="Full delivery address..." rows="3" required></textarea>
+        </div>
+        <div class="form-group">
+          <label>Message / Special Request</label>
+          <textarea id="custMessage" placeholder="Anything specific? Gift wrapping? Custom message?" rows="3"></textarea>
+        </div>
+        <div class="cart-summary-box" id="formCartSummary"></div>
+        <button type="submit" class="btn-primary full-width">Place Order 🍁</button>
+      </form>
+      <div class="contact-info">
+        <h3>Reach Us Directly</h3>
+        <p>📩 DM us on Instagram</p>
+        <p>💬 WhatsApp for quick replies</p>
+        <p>🍁 Orders are OPEN!</p>
+        <div class="social-links">
+          <a href="https://instagram.com/the_terrasole_studio" target="_blank" class="social-btn">📸 Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="leaf">🍁</span> TERRASOLE
+        <p>Two minds, one dream ✨</p>
+      </div>
+      <p class="footer-copy">© 2025 TERRASOLE. Made with love 🍁</p>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay" onclick="Cart.toggle()"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart 🛒</h3>
+      <button onclick="Cart.toggle()">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer" id="cartFooter"></div>
+  </aside>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal-overlay" id="modalOverlay" onclick="Modal.close()"></div>
+  <div class="modal" id="productModal">
+    <div class="modal-inner" id="modalContent"></div>
+  </div>
+
+  <!-- ORDER SUCCESS TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/order.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+:root {
+  /* Colors */
+  --bg: #FDF8F0;
+  --bg2: #F5EDE0;
+  --text: #2C1A0E;
+  --text-muted: #8A6A50;
+  --accent: #C4501A;
+  --accent2: #E8834A;
+  --accent-light: #FDE8D8;
+  --gold: #D4A843;
+  --green: #4A7C59;
+  --white: #FFFFFF;
+  --card-bg: #FFFCF8;
+  --border: #E8D5BE;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  /* Spacing */
+  --gap: 2rem;
+  --section-pad: 6rem 2rem;
+  --radius: 16px;
+  --radius-sm: 8px;
+
+  /* Shadows */
+  --shadow: 0 4px 24px rgba(44,26,14,0.10);
+  --shadow-hover: 0 12px 40px rgba(44,26,14,0.18);
+
+  /* Transitions */
+  --transition: 0.3s cubic-bezier(0.4,0,0.2,1);
+}
